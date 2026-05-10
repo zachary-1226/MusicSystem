@@ -1,0 +1,9 @@
+[tool.poetry]
+name = "musicsystem"
+version = "1.0.0"
+description = "Personal music management system"
+authors = ["Zachary"]
+
+[tool.poetry.dependencies]
+python = "^3.8"
+django = ">=3.0.8"
